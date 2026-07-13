@@ -12,7 +12,7 @@ function App() {
   // tracks which employee is currently being edited (null = add mode)
   const [editingId, setEditingId] = useState(null);
 
-  const API_URL = "https://ems-backend-so5p.onrender.com/employees";
+  const API_URL = "https://ems-fullstack-backend-l0zv.onrender.com/employees";
 
   // FETCH EMPLOYEES
 
